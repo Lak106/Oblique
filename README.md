@@ -1,2 +1,2 @@
 # Oblique
-Real-time and global intelligence chatbot
+Real-time and global news chatbot
