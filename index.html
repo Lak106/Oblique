@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBLIQUE</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- TOP NAV -->
+<nav class="topnav">
+  <div class="topnav-logo">
+    <div class="logo-icon"></div>
+    OBLIQUE
+  </div>
+  <div class="topnav-divider"></div>
+  <div class="topnav-subtitle">News Intelligence</div>
+  <div class="topnav-status">
+    <div class="status-pill"><div class="status-dot"></div> ONLINE</div>
+    <div class="status-pill"><div class="status-dot yellow"></div> _____</div>
+    <div class="status-pill"><div class="status-dot red"></div> 3 CRITICAL</div>
+    <div class="topnav-clock" id="clock">00:00:00 UTC</div>
+  </div>
+</nav>
+
+<!-- MAIN CHAT -->
+<main class="main">
+  <div class="chat-messages" id="chatMessages">
+
+    <!-- WELCOME STATE -->
+    <div class="welcome" id="welcomeState">
+      <div class="welcome-logo">OBLIQUE</div>
+      <div class="welcome-tagline">News Intelligence System. Real-Time</div>
+    </div>
+
+  </div>
+
+  <!-- INPUT AREA -->
+  <div class="input-area">
+    <div class="input-wrapper">
+      <textarea id="chatInput" rows="1" placeholder="// ENTER QUERY..." onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+      <button class="send-btn" onclick="sendMessage()">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        </svg>
+      </button>
+    </div>
+    <div class="input-footer">
+      <span>OBLIQUE INTELLIGENCE</span>
+    </div>
+  </div>
+</main>
+
+<!-- RIGHT SIDEBAR — NEWS -->
+<aside class="sidebar-right">
+  <div class="news-header">
+    <div class="news-header-title">FEED</div>
+    <div class="news-live-badge"><div class="news-live-dot"></div> LIVE</div>
+  </div>
+
+  <div class="news-filter-tabs">
+    <button class="news-tab active" onclick="filterTab(this)">ALL</button>
+    <button class="news-tab" onclick="filterTab(this)">CRITICAL</button>
+  </div>
+  
+  <div class="news-feed" id="newsFeed">
+    <!-- CARD 1 -->
+    <div class="news-card critical">
+      <div class="news-card-top">
+        <span class="news-priority priority-critical">CRITICAL</span>
+        <span class="news-region">EUROPE</span>
+      </div>
+      <div class="news-card-headline">Renewed artillery exchanges reported along 80km front near Zaporizhzhia</div>
+      <div class="news-card-summary">Ukrainian forces report intensified bombardment overnight with air defense systems engaged across multiple sectors.</div>
+      <div class="news-card-footer">
+        <span class="news-source">// REUTERS</span>
+        <span>4 MIN AGO</span>
+      </div>
+    </div>
+
+    <div class="news-card critical">
+      <div class="news-card-top">
+        <span class="news-priority priority-critical">CRITICAL</span>
+        <span class="news-region">EUROPE</span>
+      </div>
+      <div class="news-card-headline">Renewed artillery exchanges reported along 80km front near Zaporizhzhia</div>
+      <div class="news-card-summary">Ukrainian forces report intensified bombardment overnight with air defense systems engaged across multiple sectors.</div>
+      <div class="news-card-footer">
+        <span class="news-source">// REUTERS</span>
+        <span>4 MIN AGO</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="news-ticker">
+    <div class="news-ticker-label">▶ FEED</div>
+    <div class="ticker-scroll">
+      <span class="ticker-inner">
+        Moving headline. 
+      </span>
+    </div>
+  </div>
+</aside>
